@@ -1,9 +1,9 @@
 {
- "fetched": "2026-12-10T08:50:06+00:00",
+ "fetched": "2026-12-10T17:40:53+00:00",
  "station": "EA 0009 Richmond (tidal level, mAOD)",
  "latest": {
-  "time": "2026-12-10T08:15+00:00",
-  "level_m": 0.374
+  "time": "2026-12-10T17:15+00:00",
+  "level_m": 2.514
  },
  "current": {
   "flag": "BLACK",
@@ -13,11 +13,11 @@
  "next": {
   "flag_estimate": "BLACK",
   "at": "2026-12-10T18:00+00:00",
-  "trailing_min_m": -0.348
+  "trailing_min_m": -0.384
  },
  "surge": {
-  "delta_m": 0.04,
+  "delta_m": -0.17,
   "trend": "falling",
-  "hw_at": "2026-12-10T03:07"
+  "hw_at": "2026-12-10T15:26"
  }
 }
