@@ -1,9 +1,9 @@
 {
- "fetched": "2026-12-29T09:36:48+00:00",
+ "fetched": "2026-12-29T10:24:07+00:00",
  "station": "EA 0009 Richmond (tidal level, mAOD)",
  "latest": {
-  "time": "2026-12-29T09:15+00:00",
-  "level_m": 1.284
+  "time": "2026-12-29T10:00+00:00",
+  "level_m": 0.72
  },
  "current": {
   "flag": "BLACK",
